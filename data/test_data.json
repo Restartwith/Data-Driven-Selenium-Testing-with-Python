@@ -1,0 +1,14 @@
+[
+  {
+    "case_name": "valid_login",
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "expected_result": "success"
+  },
+  {
+    "case_name": "invalid_login",
+    "username": "standard_user",
+    "password": "wrong_password",
+    "expected_result": "failure"
+  }
+]

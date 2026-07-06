@@ -1,0 +1,3 @@
+case_name,username,password,expected_result
+valid_login,standard_user,secret_sauce,success
+invalid_password,standard_user,wrong_password,failure
